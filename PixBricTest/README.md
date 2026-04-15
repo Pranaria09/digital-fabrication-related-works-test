@@ -13,10 +13,10 @@
  - Frame stop textile's elastic recovery power with using magnet.
  - Making Grasshopper nodes.
  ![Figure 1.Grasshopper Node](https://github.com/Pranaria09/digital-fabrication-related-works-test/blob/main/PixBricTest/GrasshopperNodesPixBricFrame.png)
- - In Grasshopper Python module, coded [GeneratePixBricFrame.py](https://github.com/Pranaria09/digital-fabrication-related-works-list/PixBricTest/GeneratePixBricFrame.py).
+ - In Grasshopper Python module, coded [GeneratePixBricFrame.py](https://github.com/Pranaria09/digital-fabrication-related-works-test/blob/main/PixBricTest/GeneratePixBricFrame.py).
 
 ## Code for generating pixel tessellation patterns
  - tessellation pattern can control textile shape and stability.
  - Making Grasshopper nodes.
  ![Figure 2.Grasshopper Node](https://github.com/Pranaria09/digital-fabrication-related-works-test/blob/main/PixBricTest/GrasshopperNodesPixBricPixel.png)
- - In Grasshopper Python module, coded [GeneratePixBricPixel.py](https://github.com/Pranaria09/digital-fabrication-related-works-list/PixBricTest/GeneratePixBricPixel.py).
+ - In Grasshopper Python module, coded [GeneratePixBricPixel.py](https://github.com/Pranaria09/digital-fabrication-related-works-test/blob/main/PixBricTest/GeneratePixBricPixel.py).
